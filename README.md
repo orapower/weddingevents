@@ -1,2 +1,2 @@
 # weddingevents
-wedding event addendee management
+wedding event addendee management system
